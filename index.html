@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beyond Mile – Himalayan Adventures in Nepal</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <!-- You can add favicon, meta description, etc. later -->
+</head>
+<body>
+
+  <!-- Navbar – same across all pages -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <!-- Guest state (shown when not logged in) -->
+        <div id="guest-links" class="guest" style="display: flex; gap: 1rem;">
+          <a href="login.html" class="auth-btn">Login</a>
+          <a href="signup.html" class="auth-btn" style="background:#06413c; color:white;">Sign Up</a>
+        </div>
+
+        <!-- Logged-in state (shown when authenticated) -->
+        <div id="user-links" class="user" style="display: none; align-items: center; gap: 1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e;">Dashboard</a>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer; font-size:1rem;">
+            Logout
+          </button>
+        </div>
+
+        <!-- Dark mode toggle -->
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <!-- Mobile menu hamburger -->
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background-image: url('https://www.andbeyond.com/wp-content/uploads/sites/5/nepal-village.jpg');">
+    <div class="hero-content">
+      <h1>Trek Beyond Limits</h1>
+      <p>Journey through the breathtaking Himalayas of Nepal — Everest, Annapurna, Langtang & beyond</p>
+      <a href="tours.html" class="btn">Explore Tours</a>
+    </div>
+  </section>
+
+  <!-- Featured Destinations -->
+  <section>
+    <div class="container">
+      <h2>Featured Destinations</h2>
+      <div class="grid-3">
+        <div class="card">
+          <img src="https://www.acethehimalaya.com/wp-content/uploads/2019/04/ebc-trek-in-may.jpg" alt="Everest Base Camp">
+          <div class="card-content">
+            <h3>Everest Base Camp</h3>
+            <p class="rating">★ 4.9 (342 reviews)</p>
+            <p>Classic trek to the base of the world's highest peak.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://sherpaexpeditiontrekking.com/storage/uploads/app/models/blog/2024-07-29-9361.webp" alt="Annapurna Circuit">
+          <div class="card-content">
+            <h3>Annapurna Circuit</h3>
+            <p class="rating">★ 4.8 (289 reviews)</p>
+            <p>Diverse landscapes, high passes & charming villages.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOfWVzEKTO4Oi6EwFHo5jTdLjgm925EOAiQ&s" alt="Pokhara">
+          <div class="card-content">
+            <h3>Pokhara & Phewa Lake</h3>
+            <p class="rating">★ 4.7 (456 reviews)</p>
+            <p>Stunning lake views, paragliding & Annapurna backdrop.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section style="background:#06413c; color:white; text-align:center;">
+    <div class="container">
+      <h2 style="color:white;">Ready for Your Next Adventure?</h2>
+      <p style="max-width:700px; margin:0 auto 2rem; font-size:1.2rem;">
+        Join hundreds of happy trekkers who discovered the magic of Nepal with Beyond Mile.
+      </p>
+      <a href="tours.html" class="btn" style="background:white; color:#06413c;">View All Tours</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+      <p style="margin-top:1rem; font-size:0.95rem; opacity:0.8;">
+        Licensed & trusted trekking agency • Sustainable tourism • Personalized journeys
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

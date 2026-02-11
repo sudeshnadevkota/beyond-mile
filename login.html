@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Navbar – identical across the site -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <!-- Guest state (shown when not logged in) -->
+        <div id="guest-links" class="guest" style="display: flex; gap: 1rem;">
+          <a href="login.html" class="auth-btn">Login</a>
+          <a href="signup.html" class="auth-btn" style="background:#06413c; color:white;">Sign Up</a>
+        </div>
+
+        <!-- Logged-in state (shown after successful login) -->
+        <div id="user-links" class="user" style="display: none; align-items: center; gap: 1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e;">Dashboard</a>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer; font-size:1rem;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Login Form Section -->
+  <section style="padding-top: 140px; padding-bottom: 100px; min-height: 80vh; background: linear-gradient(to bottom, #f0f9ff, #e0f2fe);">
+    <div class="container" style="max-width: 460px;">
+      <div style="background: white; padding: 2.8rem 2.2rem; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.08);">
+
+        <div style="text-align: center; margin-bottom: 2.2rem;">
+          <h1 style="font-size: 2.2rem; color: #06413c; margin-bottom: 0.6rem;">Welcome Back</h1>
+          <p style="color: #4b5563; font-size: 1.05rem;">
+            Log in to manage your bookings and explore personalized adventures
+          </p>
+        </div>
+
+        <form id="login-form">
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Email Address</label>
+            <input type="email" name="email" required placeholder="you@example.com"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.8rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Password</label>
+            <input type="password" name="password" required placeholder="••••••••"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 1.5rem; 
+    font-size: 0.95rem;
+">
+
+  <!-- Remember Me -->
+  <label style="
+      display: flex; 
+      align-items: center; 
+      gap: 0.6rem; 
+      color: #4b5563; 
+      cursor: pointer;
+  ">
+    <input type="checkbox" style="
+        width: 16px; 
+        height: 16px; 
+        accent-color: #0d6efd; 
+        cursor: pointer;
+    ">
+    <span style="transition: 0.3s;">Remember me</span>
+  </label>
+
+  <!-- Forgot Password -->
+  <a href="#" style="
+      color: #0a6839; 
+      text-decoration: none; 
+      font-weight: 500; 
+      transition: 0.3s;
+  "
+  onmouseover="this.style.textDecoration='underline'"
+  onmouseout="this.style.textDecoration='none'">
+    Forgot password?
+  </a>
+
+</div>
+
+
+          <button type="submit" class="btn" style="width:100%; padding:1.15rem; font-size:1.1rem;">
+            Sign In
+          </button>
+        </form>
+
+        <p style="text-align: center; margin-top: 2rem; color: #4b5563;">
+          Don't have an account yet?  
+          <a href="signup.html" style="color: #06413c; font-weight: 600; text-decoration: none;">Create one now</a>
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+      <p style="margin-top:1rem; font-size:0.95rem; opacity:0.8;">
+        Licensed & trusted trekking agency • Sustainable tourism • Personalized journeys
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

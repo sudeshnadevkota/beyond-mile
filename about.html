@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Navbar – same as other pages -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <!-- Guest state -->
+        <div id="guest-links" class="guest" style="display: flex; gap: 1rem;">
+          <a href="login.html" class="auth-btn">Login</a>
+          <a href="signup.html" class="auth-btn" style="background:#06413c; color:white;">Sign Up</a>
+        </div>
+
+        <!-- Logged-in state -->
+        <div id="user-links" class="user" style="display: none; align-items: center; gap: 1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e;">Dashboard</a>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer; font-size:1rem;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Page Header -->
+  <section class="hero" style="height: 60vh; background-image: url('https://www.relaxgetaways.com/uploads/media/Must%20visit%20Places%20in%20Nepal/Must%20visit%20Places%20in%20Nepal%20ineto.jpg'); background-position: center 30%;">
+    <div class="hero-content" style="padding: 2rem; max-width: 800px;">
+      <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Our Story</h1>
+      <p style="font-size: 1.4rem; max-width: 680px;">
+        Creating meaningful journeys through Nepal's Himalayas since 2015
+      </p>
+    </div>
+  </section>
+
+  <!-- Main About Content -->
+  <section style="background: white;">
+    <div class="container">
+      <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+        <h2 style="margin-bottom: 1.5rem;">Who We Are</h2>
+        <p style="font-size: 1.15rem; line-height: 1.8; margin-bottom: 2.5rem; color: #4b5563;">
+          Beyond Mile was born from a simple passion: the love for Nepal's mountains, culture and people.<br><br>
+          Founded in 2015 by a small group of friends who kept organizing treks for each other and their close circle, 
+          what started as weekend adventures quickly grew into one of the most trusted local trekking companies in Kathmandu.
+        </p>
+
+        <p style="font-size: 1.15rem; line-height: 1.8; margin-bottom: 3rem; color: #4b5563;">
+          Today we specialize in responsible, sustainable travel experiences — from classic high-altitude treks 
+          (Everest Base Camp, Annapurna Circuit, Manaslu, Langtang) to cultural journeys, family-friendly trips, 
+          photography tours and off-the-beaten-path adventures in remote regions of Nepal, Bhutan and northern India.
+        </p>
+      </div>
+
+      <!-- Values / Why Choose Us -->
+      <div style="margin: 5rem 0;">
+        <h2 style="margin-bottom: 3rem;">Why Travelers Choose Beyond Mile</h2>
+        <div class="grid-3">
+          <div class="card" style="text-align: center; padding: 2rem 1.5rem;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem; color: #34d399;">🌿</div>
+            <h3>Sustainable & Responsible</h3>
+            <p style="color: #4b5563;">
+              We follow Leave No Trace principles, support local communities, use eco-friendly gear and contribute to trail maintenance.
+            </p>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2rem 1.5rem;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem; color: #34d399;">👥</div>
+            <h3>Local Expert Guides</h3>
+            <p style="color: #4b5563;">
+              All our guides are licensed, experienced Nepali mountaineers who speak good English and care deeply about your safety and enjoyment.
+            </p>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2rem 1.5rem;">
+            <div style="font-size: 3.5rem; margin-bottom: 1rem; color: #34d399;">❤️</div>
+            <h3>Personalized Journeys</h3>
+            <p style="color: #4b5563;">
+              Every trip is tailored — whether you're a first-time trekker, a seasoned mountaineer, traveling solo or with family.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team / Founders (optional photo section) -->
+      <div style="margin: 6rem 0; text-align: center;">
+        <h2>Meet the Team Behind Your Journey</h2>
+        <p style="margin: 1.5rem auto 3rem; max-width: 700px; color: #4b5563;">
+          A small but passionate group of people who live and breathe the mountains every day.
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem;">
+          <div style="max-width: 240px;">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" alt="Team member" 
+                 style="width:100%; height:240px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+            <h4>Ramesh Gurung</h4>
+            <p style="color:#6b7280; font-size:0.95rem;">Founder & Lead Guide</p>
+          </div>
+
+          <div style="max-width: 240px;">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400" alt="Team member" 
+                 style="width:100%; height:240px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+            <h4>Sarita Tamang</h4>
+            <p style="color:#6b7280; font-size:0.95rem;">Operations & Guest Experience</p>
+          </div>
+
+          <div style="max-width: 240px;">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" alt="Team member" 
+                 style="width:100%; height:240px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+            <h4>Bikram Rai</h4>
+            <p style="color:#6b7280; font-size:0.95rem;">Senior Mountain Guide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section style="background:#06413c; color:white; text-align:center; padding:6rem 0;">
+    <div class="container">
+      <h2 style="color:white; margin-bottom:1.5rem;">Ready to Start Your Journey?</h2>
+      <p style="max-width:680px; margin:0 auto 2.5rem; font-size:1.2rem; opacity:0.95;">
+        Whether it's your first trek or your tenth Himalayan adventure — we're here to make it safe, memorable and meaningful.
+      </p>
+      <a href="tours.html" class="btn" style="background:white; color:#06413c; padding:1.1rem 2.5rem; font-size:1.15rem;">
+        View All Tours
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+      <p style="margin-top:1rem; font-size:0.95rem; opacity:0.8;">
+        Licensed & trusted trekking agency • Sustainable tourism • Personalized journeys
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

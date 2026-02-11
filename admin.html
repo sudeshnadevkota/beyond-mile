@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .admin-wrapper {
+      display: flex;
+      min-height: 100vh;
+      padding-top: 80px;
+      background: #f8fafc;
+    }
+    .admin-sidebar {
+      width: 260px;
+      background: #06413c;
+      color: white;
+      padding: 2rem 1.5rem;
+      position: sticky;
+      top: 80px;
+      height: fit-content;
+    }
+    .admin-sidebar h3 {
+      margin-bottom: 2rem;
+      font-size: 1.4rem;
+    }
+    .admin-sidebar a {
+      display: block;
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-bottom: 0.6rem;
+      transition: background 0.2s;
+    }
+    .admin-sidebar a:hover,
+    .admin-sidebar a.active {
+      background: rgba(52,211,153,0.25);
+    }
+    .main-content {
+      flex: 1;
+      padding: 2.5rem 3rem;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.8rem;
+      margin-bottom: 4rem;
+    }
+    .admin-card {
+      background: white;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.25s;
+    }
+    .admin-card:hover {
+      transform: translateY(-8px);
+    }
+    .admin-card-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      color: #34d399;
+    }
+    .admin-card-number {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #06413c;
+      margin: 0.8rem 0;
+    }
+    .bookings-table {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+    .bookings-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .bookings-table th,
+    .bookings-table td {
+      padding: 1.2rem 1.5rem;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .bookings-table th {
+      background: #f3f4f6;
+      color: #374151;
+      font-weight: 600;
+    }
+    .status-pending    { color: #d97706; font-weight: 600; }
+    .status-confirmed  { color: #059669; font-weight: 600; }
+    .action-btn {
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      margin-right: 0.5rem;
+      transition: all 0.2s;
+    }
+    .approve-btn {
+      background: #10b981;
+      color: white;
+    }
+    .approve-btn:hover { background: #059669; }
+    .cancel-btn {
+      background: #ef4444;
+      color: white;
+    }
+    .cancel-btn:hover { background: #dc2626; }
+
+    @media (max-width: 960px) {
+      .admin-wrapper {
+        flex-direction: column;
+      }
+      .admin-sidebar {
+        width: 100%;
+        position: static;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <div id="user-links" style="display:flex; align-items:center; gap:1.4rem;">
+          <span>Admin: <strong id="user-name">Admin</strong></span>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Admin Wrapper -->
+  <div class="admin-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <h3>Admin Panel</h3>
+      <a href="admin.html" class="active">Dashboard</a>
+      <a href="#">Manage Tours</a>
+      <a href="#">Manage Destinations</a>
+      <a href="#">Bookings & Inquiries</a>
+      <a href="#">Users & Customers</a>
+      <a href="#">Payments & Finances</a>
+      <a href="#">Reviews & Feedback</a>
+      <a href="#">Settings & Reports</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <h1 style="margin-bottom: 0.8rem;">Admin Dashboard</h1>
+      <p style="color: #4b5563; margin-bottom: 3rem;">Overview of bookings, users & system status</p>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="admin-card">
+          <div class="admin-card-icon">📦</div>
+          <h3>Total Bookings</h3>
+          <div class="admin-card-number">128</div>
+          <p>This year</p>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-icon">⏳</div>
+          <h3>Pending Bookings</h3>
+          <div class="admin-card-number">14</div>
+          <p>Requires action</p>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-icon">👥</div>
+          <h3>Registered Users</h3>
+          <div class="admin-card-number">347</div>
+          <p>Active accounts</p>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-icon">💰</div>
+          <h3>Revenue (NPR)</h3>
+          <div class="admin-card-number">4.82M</div>
+          <p>YTD</p>
+        </div>
+      </div>
+
+      <!-- Recent Bookings Table -->
+      <h2 style="margin: 4rem 0 1.5rem;">Recent Bookings</h2>
+      <div class="bookings-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Tour</th>
+              <th>Date</th>
+              <th>Participants</th>
+              <th>Status</th>
+              <th>Amount</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sudeshna Devkota</td>
+              <td>Everest Base Camp</td>
+              <td>Mar 15 – Mar 28, 2026</td>
+              <td>2</td>
+              <td><span class="status-pending">Pending</span></td>
+              <td>NPR 98,000</td>
+              <td>
+                <button class="action-btn approve-btn">Approve</button>
+                <button class="action-btn cancel-btn">Cancel</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Prishu Sharma</td>
+              <td>Annapurna Circuit</td>
+              <td>Apr 5 – Apr 20, 2026</td>
+              <td>4</td>
+              <td><span class="status-confirmed">Confirmed</span></td>
+              <td>NPR 240,000</td>
+              <td>
+                <button class="action-btn approve-btn" disabled>Approved</button>
+                <button class="action-btn cancel-btn">Cancel</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Rajasbi Bogati</td>
+              <td>Ghorepani Poon Hill</td>
+              <td>Feb 20 – Feb 24, 2026</td>
+              <td>1</td>
+              <td><span class="status-pending">Pending</span></td>
+              <td>NPR 38,000</td>
+              <td>
+                <button class="action-btn approve-btn">Approve</button>
+                <button class="action-btn cancel-btn">Cancel</button>
+              </td>
+            </tr>
+
+             <tr>
+              <td>Jeshika Shrestha</td>
+              <td>Ghorepani Poon Hill</td>
+              <td>Feb 7 – Feb 14, 2026</td>
+              <td>1</td>
+              <td><span class="status-pending">Pending</span></td>
+              <td>NPR 40,000</td>
+              <td>
+                <button class="action-btn approve-btn">Approve</button>
+                <button class="action-btn cancel-btn">Cancel</button>
+              </td>
+            </tr>
+
+            <!-- Add more rows as needed -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Quick Actions -->
+      <div style="margin-top: 4rem; text-align: center;">
+        <a href="tours.html" class="btn" style="padding:1.1rem 2.8rem; margin:0 1rem;">
+          Add New Tour
+        </a>
+        <a href="#" class="btn" style="background:#06413c; color:white; padding:1.1rem 2.8rem;">
+          View All Bookings
+        </a>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Admin Access Only • All actions are logged</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

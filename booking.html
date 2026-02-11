@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Your Trek – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Navbar – consistent across site -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <!-- Guest state -->
+        <div id="guest-links" class="guest" style="display: flex; gap: 1rem;">
+          <a href="login.html" class="auth-btn">Login</a>
+          <a href="signup.html" class="auth-btn" style="background:#06413c; color:white;">Sign Up</a>
+        </div>
+
+        <!-- Logged-in state -->
+        <div id="user-links" class="user" style="display: none; align-items: center; gap: 1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e;">Dashboard</a>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer; font-size:1rem;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Booking Section -->
+  <section style="padding-top: 120px; background: linear-gradient(to bottom, #f0fdfa, #ecfdf5); min-height: 90vh;">
+    <div class="container" style="max-width: 780px;">
+      <div style="background: white; border-radius: 16px; padding: 3rem 2.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.08);">
+
+        <h1 style="font-size: 2.4rem; margin-bottom: 0.8rem; color: #06413c; text-align: center;">
+          Book Your Himalayan Adventure
+        </h1>
+        <p style="text-align: center; color: #4b5563; margin-bottom: 3rem; font-size: 1.1rem;">
+          Fill in your details below — we'll confirm availability and send you a detailed itinerary & quotation within 24 hours.
+        </p>
+
+        <form id="booking-form">
+          <!-- Hidden fields (can be pre-filled from tours page or dashboard) -->
+          <input type="hidden" name="tour_name" id="tour-name-hidden" value="">
+          <input type="hidden" name="tour_price" id="tour-price-hidden" value="">
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Tour / Package</label>
+            <input type="text" id="tour-display" placeholder="Select a tour from Tours page" readonly 
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; background:#f3f4f6; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Your Full Name *</label>
+            <input type="text" name="full_name" required placeholder="Enter your full name"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Email Address *</label>
+            <input type="email" name="email" required placeholder="you@example.com"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Phone / WhatsApp *</label>
+            <input type="tel" name="phone" required placeholder="+977 98X XXX XXXX"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Preferred Start Date *</label>
+            <input type="date" name="start_date" required
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 1.6rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Number of Participants *</label>
+            <input type="number" name="participants" min="1" required value="1"
+                   style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem;">
+          </div>
+
+          <div style="margin-bottom: 2.2rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #06413c;">Additional Notes / Special Requests</label>
+            <textarea name="notes" rows="5" placeholder="Dietary requirements, room preferences, previous trekking experience, group composition, budget notes, etc..."
+                      style="width:100%; padding:1rem; border:1px solid #d1d5db; border-radius:8px; font-size:1rem; resize:vertical;"></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width:100%; padding:1.2rem; font-size:1.15rem;">
+            Submit Booking Request
+          </button>
+        </form>
+
+        <p style="text-align: center; margin-top: 2rem; font-size: 0.95rem; color: #6b7280;">
+          By submitting, you agree to our <a href="#" style="color: #06413c;">Terms of Service</a> and <a href="#" style="color: #06413c;">Privacy Policy</a>.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Message (hidden by default – shown via JS after submit) -->
+  <div id="success-message" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 3000; align-items: center; justify-content: center;">
+    <div style="background: white; max-width: 480px; width: 90%; border-radius: 16px; padding: 3rem 2rem; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.3);">
+      <div style="font-size: 4rem; color: #10b981; margin-bottom: 1rem;">✓</div>
+      <h2 style="margin-bottom: 1rem; color: #06413c;">Booking Request Received!</h2>
+      <p style="margin-bottom: 2rem; color: #4b5563; font-size: 1.1rem;">
+        Thank you! We'll review your request and get back to you within 24 hours with availability, detailed itinerary and payment options.
+      </p>
+      <button onclick="window.location.href='dashboard.html'" class="btn" style="background:#06413c; color:white; padding:1rem 2.5rem;">
+        Go to Dashboard
+      </button>
+      <button onclick="document.getElementById('success-message').style.display='none'" style="margin-top:1rem; background:none; border:none; color:#06413c; cursor:pointer;">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+      <p style="margin-top:1rem; font-size:0.95rem; opacity:0.8;">
+        Licensed & trusted trekking agency • Sustainable tourism • Personalized journeys
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+  <!-- Page-specific script: form handling + pre-fill example -->
+  <script>
+    // Optional: pre-fill tour if coming from tours page (via URL param or localStorage)
+    // Example: ?tour=Everest+Base+Camp&price=1450
+    const urlParams = new URLSearchParams(window.location.search);
+    const tourName = urlParams.get('tour') || "Custom Trek";
+    const tourPrice = urlParams.get('price') || "";
+
+    document.getElementById('tour-display').value = tourName;
+    document.getElementById('tour-name-hidden').value = tourName;
+    document.getElementById('tour-price-hidden').value = tourPrice;
+
+    // Form submission handler (shows success message)
+    document.getElementById("booking-form")?.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      // Here you can add real fetch to backend if desired
+      // For now: show success overlay
+      document.getElementById("success-message").style.display = "flex";
+      // Optional: reset form
+      // this.reset();
+    });
+  </script>
+</body>
+</html>

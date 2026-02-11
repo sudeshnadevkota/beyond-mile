@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Destinations – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Shared Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Beyond Mile</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <!-- Guest / Logged-in states -->
+        <div id="guest-links" class="guest" style="display: flex; gap: 1rem;">
+          <a href="login.html" class="auth-btn">Login</a>
+          <a href="signup.html" class="auth-btn" style="background:#06413c; color:white;">Sign Up</a>
+        </div>
+
+        <div id="user-links" class="user" style="display: none; align-items: center; gap: 1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e;">Dashboard</a>
+          <button id="logout-btn" style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer; font-size:1rem;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header / Hero-like section -->
+  <section class="hero" style="height: 90vh; background-image: url('https://www.relaxgetaways.com/uploads/media/Most%20Visited%20Places%20in%20Nepal/Most%20Visited%20Places%20in%20Nepal%20Intero.jpg');">
+    <div class="hero-content">
+      <h1>Explore Nepal & the Himalayas</h1>
+      <p>Discover breathtaking destinations, ancient trails, sacred valleys and vibrant cultures</p>
+    </div>
+  </section>
+
+  <!-- Main content: Destinations grid -->
+  <section>
+    <div class="container">
+      <h2>Popular Destinations</h2>
+
+      <div class="grid-3">
+        <!-- Destination 1 -->
+        <div class="card">
+          <img src="https://www.nepalsanctuarytreks.com/wp-content/uploads/2019/12/49154534931_74c5ca3775_k.jpg" alt="Everest Base Camp">
+          <div class="card-content">
+            <h3>Everest Region</h3>
+            <p class="rating">★ 4.9 (342)</p>
+            <p>Everest Base Camp, Gokyo Lakes, Kala Patthar, Namche Bazaar, Tengboche Monastery</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Treks</a>
+          </div>
+        </div>
+
+        <!-- Destination 2 -->
+        <div class="card">
+          <img src="https://www.intrepidtravel.com/adventures/wp-content/uploads/2018/05/Hiker-800.jpg" alt="Annapurna">
+          <div class="card-content">
+            <h3>Annapurna Region</h3>
+            <p class="rating">★ 4.8 (289)</p>
+            <p>Annapurna Base Camp, Annapurna Circuit, Poon Hill, Ghorepani, Jomsom, Muktinath</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Treks</a>
+          </div>
+        </div>
+
+        <!-- Destination 3 -->
+        <div class="card">
+          <img src="https://www.acethehimalaya.com/wp-content/uploads/2024/02/things-to-do-in-pokhara.jpg.webp" alt="Pokhara & Surroundings">
+          <div class="card-content">
+            <h3>Pokhara & Surroundings</h3>
+            <p class="rating">★ 4.7 (456)</p>
+            <p>Phewa Lake, World Peace Pagoda, Sarangkot sunrise, Davis Falls, Gupteshwor Cave</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Treks</a>
+          </div>
+        </div>
+
+        <!-- Destination 4 -->
+        <div class="card">
+          <img src="https://sherpaexpeditiontrekking.com/storage/uploads/app/models/package/2023-12-08-4792.webp" alt="Langtang">
+          <div class="card-content">
+            <h3>Langtang Valley</h3>
+            <p class="rating">★ 4.6 (198)</p>
+            <p>Langtang National Park, Kyanjin Gompa, Tserko Ri viewpoint, Tamang culture</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Treks</a>
+          </div>
+        </div>
+
+        <!-- Destination 5 -->
+        <div class="card">
+          <img src="https://cdn.kimkim.com/files/a/content_articles/featured_photos/755fc3a48a61f1fdbe139c4cb3ef2bdaadc231dc/big-6543b712a9d5cf3188edae6df2dfef12.jpg" alt="Kathmandu Valley">
+          <div class="card-content">
+            <h3>Kathmandu Valley</h3>
+            <p class="rating">★ 4.8 (512)</p>
+            <p>Swayambhunath, Boudhanath, Pashupatinath, Bhaktapur Durbar Square, Patan</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Tours</a>
+          </div>
+        </div>
+
+        <!-- Destination 6 -->
+        <div class="card">
+          <img src="https://www.himalayanholylandtreks.com/wp-content/uploads/2019/12/upper-mustang-trek.jpg" alt="Upper Mustang">
+          <div class="card-content">
+            <h3>Upper Mustang</h3>
+            <p class="rating">★ 4.9 (124)</p>
+            <p>Lo Manthang, ancient kingdom, forbidden valley, Muktinath temple, desert landscapes</p>
+            <a href="tours.html" class="btn" style="margin-top:1rem; font-size:1rem; padding:0.8rem 1.6rem;">View Treks</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+      <p style="margin-top:1rem; font-size:0.95rem; opacity:0.8;">
+        Licensed & trusted trekking agency • Sustainable tourism • Personalized journeys
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
