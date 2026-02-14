@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Tours – Beyond Mile</title>
+
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+  <link rel="icon" type="image/png" href="image/favicon.png">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <a href="index.html" class="logo">
+        <img src="image/logo.png" alt="Beyond Mile Logo">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+
+        <div id="user-links" style="display:flex; align-items:center; gap:1.4rem;">
+          <span>Welcome, <strong id="user-name">Traveler</strong></span>
+          <a href="dashboard.html" class="auth-btn" style="background:#0f766e; color:white;">Dashboard</a>
+          <button id="logout-btn"
+            style="background:none; border:none; color:#34d399; font-weight:600; cursor:pointer;">
+            Logout
+          </button>
+        </div>
+
+        <div class="dark-toggle">
+          <button id="theme-toggle">🌙</button>
+        </div>
+
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+      </div>
+
+    </div>
+  </nav>
+  <!-- ================= END NAVBAR ================= -->
+
+
+  <div class="dashboard-wrapper">
+
+    <aside class="sidebar">
+      <h3>My Account</h3>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="my-bookings.html">🧳 My Bookings</a>
+      <a href="my-tours.html" class="active">🏔️ My Tours</a>
+      <a href="profile.html">👤 Profile</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <a href="index.html">🚪 Logout</a>
+    </aside>
+
+    <main class="main-content">
+
+      <div class="welcome">
+        <h1>My Tours</h1>
+        <p>Treks you've completed or are preparing for – relive memories and get ready for the next adventure.</p>
+      </div>
+
+      <div class="trips-grid">
+
+        <!-- Everest -->
+        <div class="trip-card">
+          <img src="https://www.acethehimalaya.com/wp-content/uploads/2019/04/ebc-trek-in-may.jpg" alt="Everest Base Camp Trek">
+          <div class="trip-info">
+            <h3>Everest Base Camp Trek</h3>
+            <div class="trip-meta">
+              <strong>Completed:</strong> April 2025<br>
+              <strong>Duration:</strong> 14 days • Max altitude: 5,364 m
+            </div>
+            <div style="margin: 1rem 0;">
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+            <div class="trip-actions">
+              <a href="#" class="btn" style="flex:1;">View Photos</a>
+              <a href="#" class="btn" style="background:#8b5cf6; color:white; flex:1;">Write Review</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Annapurna -->
+        <div class="trip-card">
+          <img src="https://cms.discoveryworldtrekking.com/media/6193/how-to-prepare-for-annapurna-circuit-trek.webp" alt="Annapurna Circuit">
+          <div class="trip-info">
+            <h3>Annapurna Circuit Trek</h3>
+            <div class="trip-meta">
+              <strong>Upcoming:</strong> April 20, 2026<br>
+              <strong>Duration:</strong> 16 days • Max altitude: 5,416 m
+            </div>
+            <div style="margin: 1rem 0;">
+              <span class="status-badge status-confirmed">Confirmed</span>
+            </div>
+            <div class="trip-actions">
+              <a href="#" class="btn" style="flex:1;">Download Packing List</a>
+              <a href="#" class="btn" style="background:#3b82f6; color:white; flex:1;">Preparation Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Langtang -->
+        <div class="trip-card">
+          <img src="https://sherpaexpeditiontrekking.com/storage/uploads/app/models/package/2023-12-08-4792.webp" alt="Langtang Valley Trek">
+          <div class="trip-info">
+            <h3>Langtang Valley Trek</h3>
+            <div class="trip-meta">
+              <strong>Completed:</strong> November 2024<br>
+              <strong>Duration:</strong> 8 days • Max altitude: 4,984 m
+            </div>
+            <div style="margin: 1rem 0;">
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+            <div class="trip-actions">
+              <a href="#" class="btn" style="flex:1;">See Memories</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="tours.html" class="btn">Discover New Treks</a>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

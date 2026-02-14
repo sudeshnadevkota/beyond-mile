@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings – Beyond Mile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+  <style>
+    .settings-card {
+      background: white;
+      border-radius: 16px;
+      padding: 2.5rem;
+      max-width: 700px;
+      margin: 0 auto 3rem;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    }
+    .settings-section {
+      margin-bottom: 2.5rem;
+    }
+    .settings-section h3 {
+      color: #06413c;
+      margin-bottom: 1.2rem;
+      font-size: 1.4rem;
+    }
+    .toggle-group {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .toggle-group:last-child {
+      border-bottom: none;
+    }
+    .toggle-label {
+      font-weight: 500;
+      color: #374151;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 26px;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: .4s;
+      border-radius: 34px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .4s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: #34d399;
+    }
+    input:checked + .slider:before {
+      transform: translateX(24px);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+     <img src="image/logo.png" alt="Beyond Mile Logo">
+     </a>
+
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  <div class="dashboard-wrapper">
+
+    <aside class="sidebar">
+      <h3>My Account</h3>
+      <a href="dashboard.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="my-booking.html"><span class="icon">🧳</span> My Bookings</a>
+      <a href="my-tours.html"><span class="icon">🏔️</span> My Tours</a>
+      <a href="profile.html"><span class="icon">👤</span> Profile</a>
+      <a href="settings.html" class="active"><span class="icon">⚙️</span> Settings</a>
+      <a href="index.html"><span class="icon">🚪</span> Logout</a>
+    </aside>
+
+    <main class="main-content">
+      <div class="welcome">
+        <h1>Settings</h1>
+        <p>Customize your experience and account preferences.</p>
+      </div>
+
+      <div class="settings-card">
+
+        <div class="settings-section">
+          <h3>Notifications</h3>
+          <div class="toggle-group">
+            <span class="toggle-label">Email notifications for booking updates</span>
+            <label class="switch">
+              <input type="checkbox" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="toggle-group">
+            <span class="toggle-label">SMS reminders before departure</span>
+            <label class="switch">
+              <input type="checkbox" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="toggle-group">
+            <span class="toggle-label">Promotional offers & trek news</span>
+            <label class="switch">
+              <input type="checkbox">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Preferences</h3>
+          <div class="toggle-group">
+            <span class="toggle-label">Dark mode (site-wide)</span>
+            <label class="switch">
+              <input type="checkbox" id="dark-mode-toggle">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="toggle-group">
+            <span class="toggle-label">Show prices in USD</span>
+            <label class="switch">
+              <input type="checkbox" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Security</h3>
+          <div style="margin: 1.5rem 0;">
+            <a href="#" class="btn" style="margin-right:1rem;">Change Password</a>
+            <a href="#" class="btn" style="background:#ef4444; color:white;">Enable Two-Factor Auth</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;">
+        <button class="btn" style="background:#6b7280; color:white;">Save Changes</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

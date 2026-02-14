@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile – Beyond Mile</title>
+
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+
+  <link rel="icon" type="image/png" href="image/favicon.png">
+
+  <style>
+    .profile-card {
+      background: white;
+      border-radius: 16px;
+      padding: 2.5rem;
+      max-width: 700px;
+      margin: 0 auto 3rem;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .profile-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    .profile-field {
+      margin-bottom: 1.5rem;
+    }
+
+    .profile-field label {
+      display: block;
+      font-weight: 600;
+      color: #06413c;
+      margin-bottom: 0.5rem;
+    }
+
+    .profile-field p {
+      font-size: 1.1rem;
+      color: #374151;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <a href="index.html" class="logo">
+        <img src="image/logo.png" alt="Beyond Mile Logo">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <span style="color:#06413c; font-weight:600;">Welcome, Traveler</span>
+        <a href="dashboard.html" class="auth-btn" style="background:#0f766e; color:white;">Dashboard</a>
+      </div>
+
+    </div>
+  </nav>
+  <!-- ================= END NAVBAR ================= -->
+
+
+  <div class="dashboard-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>My Account</h3>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="my-booking.html">🧳 My Bookings</a>
+      <a href="my-tours.html">🏔️ My Tours</a>
+      <a href="profile.html" class="active">👤 Profile</a>
+      <a href="index.html">🚪 Logout</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <div class="welcome">
+        <h1>My Profile</h1>
+        <p>Manage your personal information and preferences.</p>
+      </div>
+
+      <div class="profile-card">
+
+        <div class="profile-header">
+          <div class="profile-avatar">👤</div>
+          <div>
+            <h2>Sudeshna Shrestha</h2>
+            <p>Member since January 2025</p>
+          </div>
+        </div>
+
+        <div class="profile-field">
+          <label>Full Name</label>
+          <p>Sudeshna Shrestha</p>
+        </div>
+
+        <div class="profile-field">
+          <label>Email</label>
+          <p>sudeshna@example.com</p>
+        </div>
+
+        <div class="profile-field">
+          <label>Phone</label>
+          <p>+977 9841XXXXXX</p>
+        </div>
+
+        <div class="profile-field">
+          <label>Nationality</label>
+          <p>Nepali</p>
+        </div>
+
+        <div class="profile-field">
+          <label>Preferred Language</label>
+          <p>English / Nepali</p>
+        </div>
+
+        <div style="margin-top: 2rem;">
+          <a href="#" class="btn">Edit Profile</a>
+          <a href="#" class="btn" style="background:#ef4444; color:white; margin-left:1rem;">Change Password</a>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

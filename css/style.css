@@ -30,13 +30,13 @@ body {
   left: 0;
   right: 0;
   z-index: 1000;
-  background: rgba(6, 95, 70, 0.92);
+  background: rgba(15, 82, 63, 0.92);
   backdrop-filter: blur(8px);
   transition: background 0.4s;
 }
 
 .navbar.scrolled {
-  background: rgb(6, 95, 70);
+  background: rgb(9, 114, 84);
 }
 
 .nav-container {
@@ -51,6 +51,11 @@ body {
   font-size: 1.95rem;
   font-weight: 700;
   text-decoration: none;
+}
+.logo img {
+  height: 120px;
+  width: auto;
+  object-fit: contain;
 }
 
 .nav-links {

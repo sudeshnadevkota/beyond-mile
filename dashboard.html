@@ -5,141 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Dashboard – Beyond Mile</title>
   <link rel="stylesheet" href="css/style.css"/>
-  <style>
-    .dashboard-wrapper {
-      display: flex;
-      min-height: 100vh;
-      padding-top: 80px;
-      background: #f8fafc;
-    }
-    .sidebar {
-      width: 260px;
-      background: #06413c;
-      color: white;
-      padding: 2rem 1.5rem;
-      position: sticky;
-      top: 80px;
-      height: fit-content;
-    }
-    .sidebar h3 {
-      margin-bottom: 2rem;
-      font-size: 1.4rem;
-    }
-    .sidebar a {
-      display: block;
-      color: white;
-      padding: 1rem;
-      text-decoration: none;
-      border-radius: 8px;
-      margin-bottom: 0.6rem;
-      transition: background 0.2s;
-    }
-    .sidebar a:hover,
-    .sidebar a.active {
-      background: rgba(52,211,153,0.25);
-    }
-    .main-content {
-      flex: 1;
-      padding: 2.5rem 3rem;
-    }
-    .welcome {
-      margin-bottom: 3rem;
-    }
-    .welcome h1 {
-      color: #06413c;
-      margin-bottom: 0.6rem;
-    }
-    .overview-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.8rem;
-      margin-bottom: 4rem;
-    }
-    .card {
-      background: white;
-      border-radius: 16px;
-      padding: 2rem;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-      text-align: center;
-      transition: transform 0.25s;
-    }
-    .card:hover {
-      transform: translateY(-8px);
-    }
-    .card-icon {
-      font-size: 3.5rem;
-      margin-bottom: 1rem;
-      color: #34d399;
-    }
-    .card-number {
-      font-size: 2.8rem;
-      font-weight: 700;
-      color: #06413c;
-      margin: 0.8rem 0;
-    }
-    .upcoming-trips {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 2rem;
-      margin-bottom: 4rem;
-    }
-    .trip-card {
-      background: white;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    }
-    .trip-card img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-    }
-    .trip-info {
-      padding: 1.5rem;
-    }
-    .bookings-table {
-      background: white;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    }
-    .bookings-table table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    .bookings-table th,
-    .bookings-table td {
-      padding: 1.2rem 1.5rem;
-      text-align: left;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    .bookings-table th {
-      background: #f3f4f6;
-      color: #374151;
-      font-weight: 600;
-    }
-    .status-confirmed { color: #059669; font-weight: 600; }
-    .status-pending    { color: #d97706; font-weight: 600; }
-    .status-completed  { color: #6b7280; font-weight: 600; }
-
-    @media (max-width: 960px) {
-      .dashboard-wrapper {
-        flex-direction: column;
-      }
-      .sidebar {
-        width: 100%;
-        position: static;
-        padding: 1.5rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="css/dashboard.css"/>
 </head>
 <body>
 
   <!-- Navbar -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="logo">Beyond Mile</a>
+      <a href="index.html" class="logo">
+     <img src="image/logo.png" alt="Beyond Mile Logo">
+     </a>
 
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -168,75 +43,86 @@
     </div>
   </nav>
 
-  <!-- Dashboard Wrapper -->
   <div class="dashboard-wrapper">
 
     <!-- Sidebar -->
     <aside class="sidebar">
       <h3>My Account</h3>
-      <a href="dashboard.html" class="active">Dashboard</a>
-      <a href="#">My Bookings</a>
-      <a href="#">Tours</a>
-      <a href="#">Profile</a>
-      <a href="#">Logout</a>
+      <a href="dashboard.html" class="active"><span class="icon">🏠</span> Dashboard</a>
+      <a href="my-booking.html"><span class="icon">🧳</span> My Bookings</a>
+      <a href="my-tours.html"><span class="icon">🏔️</span> My Tours</a>
+      <a href="profile.html"><span class="icon">👤</span> Profile</a>
+      <a href="index.html"><span class="icon">🚪</span> Logout</a>
     </aside>
 
     <!-- Main Content -->
     <main class="main-content">
-
       <div class="welcome">
-        <h1>Dashboard Overview</h1>
-        <p>Welcome back! Here's a quick look at your adventures.</p>
+        <h1>Welcome back, <span id="user-name">Traveler</span>!</h1>
+        <p>Explore your upcoming Himalayan adventures and manage your bookings.</p>
       </div>
 
-      <!-- Overview Cards -->
-      <div class="overview-cards">
-        <div class="card">
+      <!-- Quick Stats -->
+      <div class="overview-grid">
+        <div class="overview-card">
           <div class="card-icon">🧳</div>
-          <h3>Active Trips</h3>
           <div class="card-number">2</div>
-          <p>Ongoing or upcoming</p>
+          <div class="card-label">Active / Upcoming Trips</div>
         </div>
-
-        <div class="card">
+        <div class="overview-card">
           <div class="card-icon">📅</div>
-          <h3>Pending Bookings</h3>
           <div class="card-number">1</div>
-          <p>Awaiting confirmation</p>
+          <div class="card-label">Pending Confirmations</div>
         </div>
-
-        <div class="card">
+        <div class="overview-card">
           <div class="card-icon">🏔️</div>
-          <h3>Total Treks</h3>
-          <div class="card-number">5</div>
-          <p>Completed & planned</p>
+          <div class="card-number">7</div>
+          <div class="card-label">Total Treks Completed</div>
         </div>
       </div>
 
       <!-- Upcoming Trips -->
-      <h2 style="margin: 4rem 0 1.5rem;">Upcoming Trips</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2rem;">
+      <h2 class="section-title">Upcoming Trips</h2>
+      <div class="trips-grid">
         <div class="trip-card">
-          <img src="https://www.acethehimalaya.com/wp-content/uploads/2019/04/ebc-trek-in-may.jpg" alt="Everest Base Camp">
+          <img src="https://www.acethehimalaya.com/wp-content/uploads/2019/04/ebc-trek-in-may.jpg" alt="Everest Base Camp Trek">
           <div class="trip-info">
-            <h3>Everest Base Camp</h3>
-            <p style="color:#4b5563;">Duration: 14 days • Starts soon</p>
-            <a href="#" class="btn" style="margin-top:1rem; display:block;">View Details</a>
+            <h3>Everest Base Camp Trek</h3>
+            <div class="trip-meta">
+              <strong>Dates:</strong> March 15 – March 28, 2026<br>
+              <strong>Duration:</strong> 14 days • Group of 8
+            </div>
+            <div style="margin: 1rem 0;">
+              <span class="status-badge status-confirmed">Confirmed</span>
+            </div>
+            <div class="trip-actions">
+              <a href="#" class="btn" style="flex:1;">View Itinerary</a>
+              <a href="#" class="btn" style="background:#ef4444; color:white; flex:1;">Contact Guide</a>
+            </div>
           </div>
         </div>
 
         <div class="trip-card">
           <img src="https://cms.discoveryworldtrekking.com/media/6193/how-to-prepare-for-annapurna-circuit-trek.webp" alt="Annapurna Circuit">
           <div class="trip-info">
-            <h3>Annapurna Circuit</h3>
-            <p style="color:#4b5563;">Duration: 16 days • Starts soon</p>
-            <a href="#" class="btn" style="margin-top:1rem; display:block;">View Details</a>
+            <h3>Annapurna Circuit Trek</h3>
+            <div class="trip-meta">
+              <strong>Dates:</strong> April 20 – May 5, 2026<br>
+              <strong>Duration:</strong> 16 days • Solo + Porter
+            </div>
+            <div style="margin: 1rem 0;">
+              <span class="status-badge status-pending">Pending Payment</span>
+            </div>
+            <div class="trip-actions">
+              <a href="#" class="btn" style="flex:1;">Complete Payment</a>
+              <a href="#" class="btn" style="background:#ef4444; color:white; flex:1;">Cancel Booking</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Recent Bookings Table -->
-      <h2 style="margin: 4rem 0 1.5rem;">Recent Bookings</h2>
+      <!-- Recent Bookings -->
+      <h2 class="section-title">Recent Bookings</h2>
       <div class="bookings-table">
         <table>
           <thead>
@@ -245,31 +131,27 @@
               <th>Date</th>
               <th>Package</th>
               <th>Status</th>
+              <th>Action</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Everest Base Camp Trek</td>
-              <td>2024-03-15</td>
-              <td>14-Day Adventure</td>
+              <td>Mar 15 – 28, 2026</td>
+              <td>14-Day Guided</td>
               <td><span class="status-confirmed">Confirmed</span></td>
+              <td><a href="#" style="color:#34d399; font-weight:600;">View</a></td>
             </tr>
             <tr>
               <td>Annapurna Circuit</td>
-              <td>2024-04-20</td>
-              <td>16-Day Trekking</td>
+              <td>Apr 20 – May 5, 2026</td>
+              <td>16-Day Classic</td>
               <td><span class="status-pending">Pending</span></td>
-            </tr>
-            <tr>
-              <td>Chitwan Safari</td>
-              <td>2024-02-10</td>
-              <td>3-Day Wildlife</td>
-              <td><span class="status-completed">Completed</span></td>
+              <td><a href="#" style="color:#34d399; font-weight:600;">Pay Now</a></td>
             </tr>
           </tbody>
         </table>
       </div>
-
     </main>
   </div>
 
@@ -281,14 +163,9 @@
   </footer>
 
   <script src="js/script.js"></script>
-
-  <!-- Update user name from localStorage (from mock login) -->
   <script>
     const userName = localStorage.getItem("userName") || "Traveler";
-    document.querySelectorAll("#user-name").forEach(el => {
-      el.textContent = userName;
-    });
+    document.querySelectorAll("#user-name").forEach(el => el.textContent = userName);
   </script>
-
 </body>
 </html>

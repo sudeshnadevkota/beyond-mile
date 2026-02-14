@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Bookings – Beyond Mile</title>
+
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+  <link rel="icon" type="image/png" href="image/favicon.png">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <a href="index.html" class="logo">
+        <img src="image/logo.png" alt="Beyond Mile Logo">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="auth-area">
+        <span style="color:#06413c; font-weight:600;">Welcome, Traveler</span>
+        <a href="dashboard.html" class="auth-btn" style="background:#0f766e; color:white;">Dashboard</a>
+      </div>
+
+    </div>
+  </nav>
+  <!-- ================= END NAVBAR ================= -->
+
+
+  <div class="dashboard-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>My Account</h3>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="my-bookings.html" class="active">🧳 My Bookings</a>
+      <a href="my-tours.html">🏔️ My Tours</a>
+      <a href="profile.html">👤 Profile</a>
+      <a href="index.html">🚪 Logout</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <div class="welcome">
+        <h1>My Bookings</h1>
+        <p>View and manage all your current and past bookings.</p>
+      </div>
+
+      <div class="bookings-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Booking ID</th>
+              <th>Destination</th>
+              <th>Date</th>
+              <th>Package</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#BK-2026001</td>
+              <td>Everest Base Camp Trek</td>
+              <td>Mar 15 – 28, 2026</td>
+              <td>14-Day Guided</td>
+              <td>$1,450</td>
+              <td><span class="status-badge status-confirmed">Confirmed</span></td>
+              <td><a href="#" style="color:#34d399;">View Details</a></td>
+            </tr>
+
+            <tr>
+              <td>#BK-2026002</td>
+              <td>Annapurna Circuit</td>
+              <td>Apr 20 – May 5, 2026</td>
+              <td>16-Day Classic</td>
+              <td>$1,680</td>
+              <td><span class="status-badge status-pending">Pending</span></td>
+              <td><a href="#" style="color:#34d399;">Complete Payment</a></td>
+            </tr>
+
+            <tr>
+              <td>#BK-2025003</td>
+              <td>Chitwan Safari</td>
+              <td>Feb 10 – 12, 2026</td>
+              <td>3-Day Wildlife</td>
+              <td>$320</td>
+              <td><span class="status-badge status-completed">Completed</span></td>
+              <td><a href="#" style="color:#34d399;">Download Invoice</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top: 3rem; text-align: center;">
+        <a href="tours.html" class="btn">Book New Tour</a>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Beyond Mile – Creating unforgettable Himalayan adventures from Kathmandu, Nepal</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
